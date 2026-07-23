@@ -43,18 +43,33 @@ public class ClientConfig {
     }
 
     private void setDefaults() {
-        oreColors.put("coal",          0xFF404040);
-        oreColors.put("copper",        0xFFB87333);
-        oreColors.put("iron",          0xFFE8E8E8);
-        oreColors.put("gold",          0xFFFFD700);
-        oreColors.put("redstone",      0xFFDC143C);
-        oreColors.put("lapis",         0xFF4169E1);
-        oreColors.put("diamond",       0xFF00FFFF);
-        oreColors.put("emerald",       0xFF50C878);
-        oreColors.put("netherite",     0xFF8A2BE2);
-        oreColors.put("nether_gold",   0xFFFFD700);
-        oreColors.put("nether_quartz", 0xFFFFFFFF);
-        oreColors.put("ancient_debris",0xFF8B4513);
+        oreColors.put("coal_ore",            0xFF404040);
+        oreColors.put("deepslate_coal_ore",  0xFF404040);
+        oreColors.put("copper_ore",          0xFFB87333);
+        oreColors.put("deepslate_copper_ore",0xFFB87333);
+        oreColors.put("iron_ore",            0xFFE8E8E8);
+        oreColors.put("deepslate_iron_ore",  0xFFE8E8E8);
+        oreColors.put("raw_iron_block",      0xFFE8E8E8);
+        oreColors.put("gold_ore",            0xFFFFD700);
+        oreColors.put("deepslate_gold_ore",  0xFFFFD700);
+        oreColors.put("raw_gold_block",      0xFFFFD700);
+        oreColors.put("redstone_ore",        0xFFDC143C);
+        oreColors.put("deepslate_redstone_ore",0xFFDC143C);
+        oreColors.put("redstone_block",     0xFFDC143C);
+        oreColors.put("lapis_ore",           0xFF4169E1);
+        oreColors.put("deepslate_lapis_ore", 0xFF4169E1);
+        oreColors.put("lapis_block",         0xFF4169E1);
+        oreColors.put("diamond_ore",         0xFF00FFFF);
+        oreColors.put("deepslate_diamond_ore",0xFF00FFFF);
+        oreColors.put("diamond_block",       0xFF00FFFF);
+        oreColors.put("emerald_ore",         0xFF50C878);
+        oreColors.put("deepslate_emerald_ore",0xFF50C878);
+        oreColors.put("emerald_block",       0xFF50C878);
+        oreColors.put("nether_gold_ore",     0xFFFFD700);
+        oreColors.put("nether_quartz_ore",   0xFFFFFFFF);
+        oreColors.put("quartz_block",        0xFFFFFFFF);
+        oreColors.put("ancient_debris",      0xFF8B4513);
+        oreColors.put("netherite_block",     0xFF8A2BE2);
 
         chestColors.put("chest",        0xFF8B4513);
         chestColors.put("trapped_chest",0xFFDC143C);

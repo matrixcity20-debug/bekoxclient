@@ -59,11 +59,6 @@ public final class BlockUtil {
     public static String getOreKey(Block block) {
         return block.getTranslationKey()
                 .replace("block.minecraft.", "")
-                .replace("_ore", "")
-                .replace("_block", "")
-                .replace("deepslate_", "")
-                .replace("raw_", "")
-                .replace("nether_", "")
                 .toLowerCase();
     }
 

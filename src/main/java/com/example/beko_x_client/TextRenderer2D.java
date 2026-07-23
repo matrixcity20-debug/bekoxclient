@@ -173,8 +173,8 @@ public class TextRenderer2D {
         // Eski kod her iki açıyı da +işaretiyle kullandığı için etiketler ekranın
         // tersine yansıyordu (çoğu zaman off-screen kalıyordu).
         Matrix4f viewMatrix = new Matrix4f()
-                .rotateX((float) Math.toRadians(-camera.getPitch()))
-                .rotateY((float) Math.toRadians(-(camera.getYaw() + 180.0f)));
+                .rotateX((float) Math.toRadians(camera.getPitch()))
+                .rotateY((float) Math.toRadians(camera.getYaw() + 180.0f));
 
         org.joml.Vector4f clip = new org.joml.Vector4f(
                 (float) worldPos.x, (float) worldPos.y, (float) worldPos.z, 1.0f);
