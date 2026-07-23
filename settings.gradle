@@ -1,0 +1,17 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.minecraftforge.net' }
+        maven { url = 'https://maven.fabricmc.net' }
+        maven { url = 'https://maven.quiltmc.org/repository/release' }
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+plugins {
+    // Bu eklenti Gradle'ın doğru JDK'yı otomatik indirmesini sağlar.
+    // Java önceden kurulu olmasa bile proje derlenebilir.
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.8.0'
+}
+
+rootProject.name = 'beko_x_client'

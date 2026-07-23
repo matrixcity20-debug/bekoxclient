@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.example.beko_x_client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "GameRendererMixin",
+    "BlockRenderManagerMixin",
+    "BlockModelRendererMixin",
+    "LightmapTextureManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
